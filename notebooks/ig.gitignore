@@ -1,0 +1,5 @@
+# Ignorar dados do banco
+data/
+pgdata/
+__pycache__/
+.ipynb_checkpoints/
